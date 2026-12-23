@@ -1,6 +1,6 @@
 # springboot-demo
 
-簡單的 Spring Boot 範例：用 Bearer token 保護 API，並附 Swagger 文件。需要 JDK 23。
+簡單的 Spring Boot 範例：用 Bearer token 保護 API，並附 Swagger 文件。需要 JDK 25。
 
 ```bash
 export API_SECRET_KEY=自己產生的一長串隨機字串
