@@ -81,8 +81,10 @@ python run_browser.py
 
 ## 範例二：springboot-demo 🔐
 
+先回到 clone 下來的 `agent-skills-reference/` 資料夾，再執行：
+
 ```bash
-cd agent-skills-reference/springboot-demo
+cd springboot-demo
 export API_SECRET_KEY=自己產生的一長串隨機字串
 ./gradlew bootRun        # Windows 用 gradlew.bat
 ```
