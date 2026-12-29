@@ -9,6 +9,8 @@
   <img src="https://img.shields.io/badge/%E6%8E%88%E6%AC%8A-MIT-30363d?style=for-the-badge" alt="授權: MIT">
 </p>
 
+<h3><a href="README.en.md">English</a> | 繁體中文</h3>
+
 常見 AI agent skill <b>是從哪裡來的</b>、用什麼授權，<br>
 再加上兩個可以照著改的小範例。
 
@@ -27,8 +29,6 @@ pie showData
     "alirezarezvani/claude-skills" : 10
     "其他 9 個 repo" : 26
 ```
-
-> **English summary:** An index of where common AI agent skills come from, matched by file hash against their source repositories, plus small browser-use and Spring Boot examples. Links only; no third-party skills are copied here. MIT licensed.
 
 ## 這裡有什麼 🎯
 
